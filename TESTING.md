@@ -19,3 +19,7 @@ Create JSON and Markdown report destinations exclusively. Verify a destination c
 ## 1.1.0 readable comparison sheets
 
 Render a side-by-side Markdown table without changing JSON comparison semantics or selected-field order. Distinguish missing, null, booleans, numbers and strings; preserve nested values. Escape user-controlled table text and choose a safe evidence fence. Retain full JSON comparison evidence and exclusive output creation.
+
+## Summarize a manuscript revision handoff
+
+Run python -m edition_comparison_sheet.drafts draft-counts.json with a Manuscript Placeholder Collector handoff. Compare unresolved totals before and after revision. Duplicate section/category pairs and inconsistent deltas are rejected.
