@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 14, 2026
+
+- Summarize a manuscript revision handoff.
+
 ## 1.1.0
 
 - Show a readable side-by-side Markdown comparison table with typed values and explicit missing fields.

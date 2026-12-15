@@ -69,3 +69,7 @@ python -m build
 The project is feature-complete for its documented v1 scope. Maintenance focuses on correctness, security, compatibility, and well-supported input improvements.
 
 Part of the [Logan Pendragon Forge open-source collection](https://www.loganpendragonforge.com/open-source/). Licensed under the [MIT License](LICENSE).
+
+## Summarize a manuscript revision handoff
+
+Run python -m edition_comparison_sheet.drafts draft-counts.json with a Manuscript Placeholder Collector handoff. Compare unresolved totals before and after revision. Duplicate section/category pairs and inconsistent deltas are rejected.
